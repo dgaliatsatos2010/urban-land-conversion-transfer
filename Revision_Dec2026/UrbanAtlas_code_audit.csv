@@ -1,0 +1,13 @@
+city,layer,field,n,gap,cloud,hash_match
+Kavala,2018,code_2018,2790,0,0,True
+Kavala,2021,code_2021,4379,0,0,True
+Kavala,change,code_2018,18,0,0,True
+Kavala,change,code_2021,18,0,0,True
+Graz,2018,code_2018,52464,0,0,True
+Graz,2021,code_2021,56066,0,0,True
+Graz,change,code_2018,1141,0,0,True
+Graz,change,code_2021,1141,0,0,True
+Tirana,2018,code_2018,22625,0,0,True
+Tirana,2021,code_2021,23086,0,0,True
+Tirana,change,code_2018,1244,0,0,True
+Tirana,change,code_2021,1244,0,0,True
