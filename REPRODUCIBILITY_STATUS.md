@@ -15,3 +15,9 @@ Reproduction script: `Reviewer2_Analyses/reproduce_permutation_30.py`. The scrip
 
 ## Caveats
 The original nine Copernicus ZIP archives are not redistributed. The original `SHA256SUMS.csv` applies to the initial research bundle, not subsequent generated permutation files. The project has no archival DOI or versioned release tag yet. Reproduction in an automated runner does not constitute independent third-party scientific replication.
+
+
+## December 2026 revision evidence
+The [Revision_Dec2026 directory](https://github.com/dgaliatsatos2010/urban-land-conversion-transfer/tree/ba8f85d7b77b4bc489c711734737ae9414f13134/Revision_Dec2026) archives source-product code audits, polygon containment results, contextual land-use and GHSL population workbooks, and a Kavala audit script and illustration. On 2 December 2026, all 11 payload files retrieved from GitHub matched the SHA-256 values in the directory's separate manifest. This verifies file integrity, not independent thematic accuracy or end-to-end reproduction. Graz and Tirana containment checks use archived common status masks. Exact GHSL release and zonal aggregation methodology remain pending. The original source archives are not redistributed. The original root manifest is historical; the December manifest is separate.
+
+The previously successful automated workflow (run no. 6, commit `8c98aebab340b5a01f071a59b191e09866b4c1d5`) checked frozen original analytical tables, archived metrics and the 360 permutation evaluations. It did not reconstruct all results from raw CLMS archives.
