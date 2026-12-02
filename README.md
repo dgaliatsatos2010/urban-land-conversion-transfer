@@ -49,3 +49,7 @@ For the original source-mask and label-filter checks, the same environment varia
 
 ## Public release verification
 The complete reviewer analysis bundle was pushed on 20 November 2026 at commit `aa94dee4514abaf3370cd5328a54a669ce03ae75`. GitHub confirms 74 files changed in that commit, and the published `SHA256SUMS.csv` is available. Original CLMS raw archives are not included. This commit is not a versioned GitHub release or an independently rerun verification; check the pinned commit for an immutable reference.
+
+
+## December 2026 revision evidence
+The [Revision_Dec2026 directory](https://github.com/dgaliatsatos2010/urban-land-conversion-transfer/tree/ba8f85d7b77b4bc489c711734737ae9414f13134/Revision_Dec2026) archives source-product code audits, polygon containment results, contextual land-use and GHSL population workbooks, and a Kavala audit script and illustration. On 2 December 2026, all 11 payload files retrieved from GitHub matched the SHA-256 values in the directory's separate manifest. This verifies file integrity, not independent thematic accuracy or end-to-end reproduction. Graz and Tirana containment checks use archived common status masks. Exact GHSL release and zonal aggregation methodology remain pending. The original source archives are not redistributed. The original root manifest is historical; the December manifest is separate.
